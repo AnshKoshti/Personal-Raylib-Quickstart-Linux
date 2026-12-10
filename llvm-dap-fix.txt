@@ -1,0 +1,9 @@
+1. Set into .bashrc
+- echo 'unset DEBUGINFOD_URLS' >> ~/.bashrc
+
+2. Set into vscode user settings.
+- "lldb-dap.environment": {
+    "DEBUGINFOD_URLS": ""
+   }
+
+3. Source .bashrc
